@@ -1,0 +1,11 @@
+name: geo
+channels:
+  - defaults
+dependencies:
+  - geopandas
+  - python=3.12
+  - jupyterlab
+  - matplotlib
+  - pandas
+  - openpyxl
+prefix: /opt/miniconda3/envs/geo
