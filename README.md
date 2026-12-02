@@ -4,7 +4,7 @@ This repository provides python code to generate a GeoPandas GeoDataFrame from t
 
 This python pipline can be rerun to reflect any updates in field deployments (re reproducibility & efficiency). 
 
-# Links to relevant projects and grants
+## Links to relevant projects and grants
 - [Geophysical Research Infrastructure for Antarctica (GRIT)](https://www.auscope.org.au/projects/geophysical-research-infrastructure-for-antarctica-grit)
 - [2025 Australian Research Council (ARC) Laureate Fellowship awarded to Professor Anya Reading (FL250100087)](https://www.arc.gov.au/2025-laureate-profile-professor-anya-reading)
 
@@ -25,6 +25,8 @@ Please specify input and outputs paths in [paths.py](paths.py).
 # Maps
 
 We will include the resulting maps here.
+
+![Denman glacier deployments by the Compute Antarctic group](maps/Denman.png)
 
 # References
 
